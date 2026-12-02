@@ -10,10 +10,10 @@ python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
-Accept the Gemma license at https://huggingface.co/google/gemma-3-1b-it and authenticate with `huggingface-cli login` if required. The model is downloaded on the first real run. Do not commit access tokens. Install Hadolint from https://github.com/hadolint/hadolint/releases if scanning a dataset.
+Accept the Gemma license at https://huggingface.co/google/gemma-3-1b-it and authenticate with `huggingface-cli login` if required. The model is downloaded on the first real run.
 
 ## Run
-Place the instructor PDFs locally (do not publish the benchmark PDFs to GitHub). Run any of the five assigned pairs using:
+Place the PDFs locally. Run any of the five assigned pairs using:
 ```sh
 python main.py docker-cis-v0.pdf docker-cis-v1.pdf
 python main.py docker-cis-v0.pdf docker-cis-v2.pdf
