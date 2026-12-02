@@ -1,0 +1,9 @@
+pypdf==5.4.0
+PyYAML==6.0.2
+pandas==2.2.3
+transformers==4.53.3
+torch==2.7.1
+accelerate==1.8.1
+sentencepiece==0.2.0
+pytest==8.4.1
+pyinstaller==6.14.2
